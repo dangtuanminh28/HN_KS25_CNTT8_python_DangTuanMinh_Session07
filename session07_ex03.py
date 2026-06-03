@@ -19,6 +19,27 @@ Giải pháp
   .replace(): Dùng để tìm và xóa bỏ hoàn toàn các ký tự dấu gạch ngang -
   .isdigit(): Kiểm tra có phải là số không
   slicing để lấy ra các ký tự số điện thoại rồi nối chuỗi *** để ẩn thông tin
+
+Mô tả luồng
+Bước 1: Khởi tạo dữ liệu thô raw_data
+Bước 2: Vòng lặp while True hiển thị 4 chức năng và biến choice cho người dùng lựa chọn
+Bước 3: Điều kiện if elif else
+    choice == '1': In trực tiếp chuỗi thô và quay lại while
+    choice == '2': Tách chuỗi bằng dấu | để lấy danh sách nhân viên
+        - Chạy vòng lặp for qua từng người: Tách tiếp bằng dấu ;
+        - Chuẩn hóa chữ hoa, thường cho các trường thông tin
+        - Điều kiện điện thoại: xóa dấu -
+          Nếu là số che số bằng ký tự *****
+          Nếu là chữ hiển thị "Invalid Format"
+        - In kết quả ròi quay về while
+    choice == '3': 
+        - Nhập ID cần tìm, tự động xóa khoảng trắng và viết hoa
+        - Duyệt qua danh sách để so sánh:
+          Nếu trùng in thông tin nhân viên ấy
+          Nếu ko thấy in ra "Không tìm thấy nhân viên"
+        - Quay về vòng lặp
+    choice == '4': in thông báo "Thoát chương trình" và break luôn vòng lặp
+    else : sẽ thông báo nhập lại nếu người dùng nhập sai và vòng lại cho đến khi nào thỏa mãn
 '''
 
 raw_data = " eMP-001; nguyen van a ;0987654321;sale | Emp-002; Tran Thi B; 0912-345-678 ; mkt | EMP-003 ; le van C ; 0988abc123 ; IT "
